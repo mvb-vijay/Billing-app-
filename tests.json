@@ -1,0 +1,2697 @@
+[
+  {
+    "id": 1,
+    "name": "25 Hydroxy Vitamin D",
+    "mrp": 1850.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Absolute Eosinophil Count (AEC)",
+    "mrp": 100.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Absolute Lymphocyte Count",
+    "mrp": 310.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Absolute Monocyte Count",
+    "mrp": 310.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Absolute Neutrophil Count (ANC)",
+    "mrp": 310.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "Acetone (Ketone), Urine",
+    "mrp": 110.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "Activated Partial Thromboplastin Time (APTT)",
+    "mrp": 250.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "ADA, Ascitic fluid",
+    "mrp": 800.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 9,
+    "name": "ADA, CSF",
+    "mrp": 800.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 10,
+    "name": "ADA, Pericardial Fluid",
+    "mrp": 800.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 11,
+    "name": "ADA, Peritoneal Fluid",
+    "mrp": 800.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 12,
+    "name": "ADA, Pleural fluid",
+    "mrp": 800.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 13,
+    "name": "ADA, Serum",
+    "mrp": 800.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 14,
+    "name": "ADA, Synovial Fluid",
+    "mrp": 800.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 15,
+    "name": "AFB Stain, Ascitic Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 16,
+    "name": "AFB Stain, Bronchial Wash",
+    "mrp": 260.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 17,
+    "name": "AFB Stain, CSF",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 18,
+    "name": "AFB Stain, Guided Aspirate",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 19,
+    "name": "AFB Stain, Pericardial Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 20,
+    "name": "AFB Stain, Peritoneal Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 21,
+    "name": "AFB Stain, Pleural Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 22,
+    "name": "AFB Stain, Pus",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 23,
+    "name": "AFB Stain, Sputum",
+    "mrp": 220.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 24,
+    "name": "AFB Stain, Sputum (3 Samples)",
+    "mrp": 770.0,
+    "special": 270.0,
+    "active": true
+  },
+  {
+    "id": 25,
+    "name": "AFB Stain, Synovial Fluid",
+    "mrp": 260.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 26,
+    "name": "AFB Stain, Urine",
+    "mrp": 260.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 27,
+    "name": "Air Sampling for Sterility Check",
+    "mrp": 210.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 28,
+    "name": "Albumin, Serum",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 29,
+    "name": "Albumin, Urine 24H",
+    "mrp": 410.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 30,
+    "name": "Albumin, Urine Spot",
+    "mrp": 110.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 31,
+    "name": "Alkaline Phosphatase (ALP)",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 32,
+    "name": "Alpha Feto Protein (AFP)",
+    "mrp": 1230.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 33,
+    "name": "ALT (SGPT)",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 34,
+    "name": "Amylase, Fluid",
+    "mrp": 410.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 35,
+    "name": "Amylase, Serum",
+    "mrp": 350.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 36,
+    "name": "ANA Profile",
+    "mrp": 4800.0,
+    "special": 1600.0,
+    "active": true
+  },
+  {
+    "id": 37,
+    "name": "Angiotensing Converting Enzyme (ACE)",
+    "mrp": 1100.0,
+    "special": 450.0,
+    "active": true
+  },
+  {
+    "id": 38,
+    "name": "Anti ds DNA",
+    "mrp": 1020.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 39,
+    "name": "Anti Neutrophil Cytoplasmic Antibody (ANCA)",
+    "mrp": 2350.0,
+    "special": 700.0,
+    "active": true
+  },
+  {
+    "id": 40,
+    "name": "Anti Nuclear Antibody, (ANA)",
+    "mrp": 1000.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 41,
+    "name": "Anti Streptolisin O (ASO)",
+    "mrp": 150.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 42,
+    "name": "AST (SGOT)",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 43,
+    "name": "Bence Jones Proteins, Urine",
+    "mrp": 310.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 44,
+    "name": "Beta HCG, Serum",
+    "mrp": 1300.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 45,
+    "name": "Bile Salts and Bile Pigments , Urine",
+    "mrp": 210.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 46,
+    "name": "Bilirubin, (Total,Direct,Indirect)",
+    "mrp": 410.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 47,
+    "name": "Bilirubin, Direct",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 48,
+    "name": "Bilirubin, Total",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 49,
+    "name": "Biochemical analysis, Ascitic fluid",
+    "mrp": 510.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 50,
+    "name": "Biochemical analysis, CSF",
+    "mrp": 510.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 51,
+    "name": "Biochemical analysis, Pericardial fluid",
+    "mrp": 510.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 52,
+    "name": "Biochemical analysis, Peritoneal fluid",
+    "mrp": 510.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 53,
+    "name": "Biochemical analysis, Pleural fluid",
+    "mrp": 510.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 54,
+    "name": "Biochemical analysis, Synovial fluid",
+    "mrp": 510.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 55,
+    "name": "Biological Indicator Sterility Check",
+    "mrp": 210.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 56,
+    "name": "Blood Culture and Sensitivity, Adult",
+    "mrp": 1000.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 57,
+    "name": "Blood Culture and Sensitivity, Child",
+    "mrp": 1000.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 58,
+    "name": "Blood Grouping and Rh Typing",
+    "mrp": 210.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 59,
+    "name": "Blood Urea Nitrogen (BUN)",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 60,
+    "name": "Bun Creatinine Ratio",
+    "mrp": 410.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 61,
+    "name": "CA - 125",
+    "mrp": 1300.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 62,
+    "name": "CA 15.3",
+    "mrp": 1640.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 63,
+    "name": "CA 19.9",
+    "mrp": 1500.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 64,
+    "name": "Calcitonin (Thyrocalcitonin),Serum",
+    "mrp": 3570.0,
+    "special": 1000.0,
+    "active": true
+  },
+  {
+    "id": 65,
+    "name": "Calcium, Ionized",
+    "mrp": 700.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 66,
+    "name": "Calcium, Serum",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 67,
+    "name": "Calcium, Urine 24H",
+    "mrp": 150.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 68,
+    "name": "Calcium, Urine Spot",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 69,
+    "name": "Calcium/Creatinine Ratio, Urine spot",
+    "mrp": 620.0,
+    "special": 170.0,
+    "active": true
+  },
+  {
+    "id": 70,
+    "name": "C-ANCA",
+    "mrp": 1530.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 71,
+    "name": "Carcino Embroynic Antigen (CEA)",
+    "mrp": 1240.0,
+    "special": 280.0,
+    "active": true
+  },
+  {
+    "id": 72,
+    "name": "Cardiac Enzymes",
+    "mrp": 1530.0,
+    "special": 750.0,
+    "active": true
+  },
+  {
+    "id": 73,
+    "name": "Cardiolipin IgA Antibody",
+    "mrp": 1230.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 74,
+    "name": "Cardiolipin IgG Antibody",
+    "mrp": 1230.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 75,
+    "name": "Cardiolipin IgM Antibody",
+    "mrp": 1230.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 76,
+    "name": "Cardiolipin Profile",
+    "mrp": 3270.0,
+    "special": 750.0,
+    "active": true
+  },
+  {
+    "id": 77,
+    "name": "CD 4 & CD 8 Count",
+    "mrp": 2450.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 78,
+    "name": "CD 4 Count",
+    "mrp": 1500.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 79,
+    "name": "CD 8 Count",
+    "mrp": 2000.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 80,
+    "name": "CD3, CD 4 & CD 8 Count",
+    "mrp": 2550.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 81,
+    "name": "Cell count & cell type, Ascitic Fluid",
+    "mrp": 300.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 82,
+    "name": "Cell count & cell type, CSF",
+    "mrp": 410.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 83,
+    "name": "Cell count & cell type, Pericardial Fluid",
+    "mrp": 410.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 84,
+    "name": "Cell count & cell type, Peritoneal Fluid",
+    "mrp": 410.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 85,
+    "name": "Cell count & cell type, Pleural Fluid",
+    "mrp": 410.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 86,
+    "name": "Cell count & cell type, Synovial Fluid",
+    "mrp": 410.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 87,
+    "name": "Ceruloplasmin(Copper Oxidase), Serum",
+    "mrp": 1530.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 88,
+    "name": "Chlorides, Serum",
+    "mrp": 150.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 89,
+    "name": "Chlorides, Urine 24H",
+    "mrp": 410.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 90,
+    "name": "Chlorides, Urine Spot",
+    "mrp": 310.0,
+    "special": 140.0,
+    "active": true
+  },
+  {
+    "id": 91,
+    "name": "Cholesterol, HDL-Direct",
+    "mrp": 150.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 92,
+    "name": "Cholesterol, LDL-Direct",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 93,
+    "name": "Cholesterol, VLDL",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 94,
+    "name": "Cholesterol,Total",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 95,
+    "name": "Chyle, Urine",
+    "mrp": 300.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 96,
+    "name": "CK-MB",
+    "mrp": 510.0,
+    "special": 170.0,
+    "active": true
+  },
+  {
+    "id": 97,
+    "name": "Complement-3",
+    "mrp": 1230.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 98,
+    "name": "Complement-4",
+    "mrp": 1230.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 99,
+    "name": "Complete Blood Count(CBC)",
+    "mrp": 300.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 100,
+    "name": "Complete Blood Picture (CBP)",
+    "mrp": 400.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 101,
+    "name": "Complete Urine Examination (CUE)",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 102,
+    "name": "Coombs Test - Direct (DCT)",
+    "mrp": 720.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 103,
+    "name": "Coombs Test - Indirect (ICT)",
+    "mrp": 720.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 104,
+    "name": "Copper, Serum",
+    "mrp": 1640.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 105,
+    "name": "Cortisol (4 PM)",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 106,
+    "name": "Cortisol (8 AM)",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 107,
+    "name": "Cortisol (8AM & 4 PM)",
+    "mrp": 920.0,
+    "special": 400.0,
+    "active": true
+  },
+  {
+    "id": 108,
+    "name": "CPK- MB",
+    "mrp": 510.0,
+    "special": 170.0,
+    "active": true
+  },
+  {
+    "id": 109,
+    "name": "C-Reactive Proteins (CRP)",
+    "mrp": 150.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 110,
+    "name": "Creatine Kinase (CPK)",
+    "mrp": 600.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 111,
+    "name": "Creatinine Clearance Test",
+    "mrp": 620.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 112,
+    "name": "Creatinine Clearance Test, Urine 24H",
+    "mrp": 620.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 113,
+    "name": "Creatinine, Serum",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 114,
+    "name": "Creatinine, Urine 24H",
+    "mrp": 150.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 115,
+    "name": "Creatinine, Urine Spot",
+    "mrp": 150.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 116,
+    "name": "Creatinine-GFR by MDRD",
+    "mrp": 510.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 117,
+    "name": "Cryptosporidium",
+    "mrp": 360.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 118,
+    "name": "Culture and Sensitivity, Guided Aspirate",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 119,
+    "name": "Culture and Sensitivity, Ascitic Fluid",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 120,
+    "name": "Culture and Sensitivity, CSF",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 121,
+    "name": "Culture and Sensitivity, Ear/Eye Swab",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 122,
+    "name": "Culture and Sensitivity, ET Tip",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 123,
+    "name": "Culture and Sensitivity, Nasal Swab",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 124,
+    "name": "Culture and Sensitivity, Pericardial Fluid",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 125,
+    "name": "Culture and Sensitivity, Peritoneal Fluid",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 126,
+    "name": "Culture and Sensitivity, Pleural Fluid",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 127,
+    "name": "Culture and Sensitivity, Pus",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 128,
+    "name": "Culture and Sensitivity, Semen",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 129,
+    "name": "Culture and Sensitivity, Sputum",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 130,
+    "name": "Culture and Sensitivity, Stool",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 131,
+    "name": "Culture and Sensitivity, Synovial Fluid",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 132,
+    "name": "Culture and Sensitivity, Throat Swab",
+    "mrp": 700.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 133,
+    "name": "Culture and Sensitivity, Tissue",
+    "mrp": 700.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 134,
+    "name": "Culture and Sensitivity, Urine",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 135,
+    "name": "Culture and Sensitivity, Water",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 136,
+    "name": "Culture and Sensitivity, Water - 9",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 137,
+    "name": "Culture and Sensitivity,Urethral Swab",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 138,
+    "name": "Culture and Sensitivity,Vaginal Swab",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 139,
+    "name": "Culture and Sensitivity,Wound Swab",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 140,
+    "name": "Culture and Sensivity ,Cervical swab",
+    "mrp": 500.0,
+    "special": 110.0,
+    "active": true
+  },
+  {
+    "id": 141,
+    "name": "Cyclic Citrullinated Peptide (CCP) Antibody",
+    "mrp": 1640.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 142,
+    "name": "Cytology, Ascitic Fluid",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 143,
+    "name": "Cytology, CSF",
+    "mrp": 700.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 144,
+    "name": "Cytology, Drain Fluid",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 145,
+    "name": "Cytology, Fine Needle Aspiration",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 146,
+    "name": "Cytology, Nipple Discharge",
+    "mrp": 700.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 147,
+    "name": "Cytology, Papsmear",
+    "mrp": 1200.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 148,
+    "name": "Cytology, Percicardial Fluid",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 149,
+    "name": "Cytology, Peritoneal Fluid",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 150,
+    "name": "Cytology, Pleural Fluid",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 151,
+    "name": "Cytology, Pus",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 152,
+    "name": "Cytology, Urine",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 153,
+    "name": "Cytomegalo Virus (CMV) IgG Antibody",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 154,
+    "name": "Cytomegalo Virus (CMV) IgM Antibody",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 155,
+    "name": "D-Dimer",
+    "mrp": 1640.0,
+    "special": 650.0,
+    "active": true
+  },
+  {
+    "id": 156,
+    "name": "Dehydro Epiandrosterone (DHEA)",
+    "mrp": 2550.0,
+    "special": 1400.0,
+    "active": true
+  },
+  {
+    "id": 157,
+    "name": "Dengue IgG Antibody",
+    "mrp": 1230.0,
+    "special": 280.0,
+    "active": true
+  },
+  {
+    "id": 158,
+    "name": "Dengue IgM Antibody",
+    "mrp": 1230.0,
+    "special": 280.0,
+    "active": true
+  },
+  {
+    "id": 159,
+    "name": "Dengue Antigen (NS1), Serum",
+    "mrp": 1000.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 160,
+    "name": "Dengue Serology",
+    "mrp": 2550.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 161,
+    "name": "Differential Count (DC)",
+    "mrp": 100.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 162,
+    "name": "Double Marker Test",
+    "mrp": 3060.0,
+    "special": 700.0,
+    "active": true
+  },
+  {
+    "id": 163,
+    "name": "Electrolytes, 24H Urine",
+    "mrp": 510.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 164,
+    "name": "Electrolytes, Dialysis Fluid",
+    "mrp": 720.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 165,
+    "name": "Electrolytes, Serum",
+    "mrp": 450.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 166,
+    "name": "Electrolytes, Urine spot",
+    "mrp": 450.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 167,
+    "name": "Erythrocyte Sedimentation Rate (ESR)",
+    "mrp": 60.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 168,
+    "name": "Estradiol (E2)",
+    "mrp": 700.0,
+    "special": 180.0,
+    "active": true
+  },
+  {
+    "id": 169,
+    "name": "Factor-I (Fibrinogen) Activity",
+    "mrp": 1230.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 170,
+    "name": "Fat globules, Urine",
+    "mrp": 210.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 171,
+    "name": "Fat, Stool",
+    "mrp": 210.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 172,
+    "name": "Ferritin, Serum",
+    "mrp": 1000.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 173,
+    "name": "Fibronogen Degradation Product (FDP)",
+    "mrp": 1530.0,
+    "special": 450.0,
+    "active": true
+  },
+  {
+    "id": 174,
+    "name": "FNAC Blind Procedure & Report",
+    "mrp": 1500.0,
+    "special": 1000.0,
+    "active": true
+  },
+  {
+    "id": 175,
+    "name": "Folate, Serum (Vit B-9)",
+    "mrp": 1020.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 176,
+    "name": "Follicular Stimulating Hormone (FSH)",
+    "mrp": 550.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 177,
+    "name": "Fructose, Semen",
+    "mrp": 510.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 178,
+    "name": "Fungal Culture, Body fluid",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 179,
+    "name": "Fungal Culture, Guided Aspirate",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 180,
+    "name": "Fungal Culture, Hair",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 181,
+    "name": "Fungal Culture, Nail",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 182,
+    "name": "Fungal Culture, Pus",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 183,
+    "name": "Fungal Culture, Skin",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 184,
+    "name": "Fungal Culture, Sputum",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 185,
+    "name": "Fungal Culture, Swab",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 186,
+    "name": "Fungal Culture, Tissue",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 187,
+    "name": "Fungal Culture, Urine",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 188,
+    "name": "Gamma GT (GGTP)",
+    "mrp": 500.0,
+    "special": 60.0,
+    "active": true
+  },
+  {
+    "id": 189,
+    "name": "Giemsa Stain, Blood Parasites",
+    "mrp": 310.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 190,
+    "name": "Glucose Challange Test (GCT)",
+    "mrp": 100.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 191,
+    "name": "Glucose Tolerance Test (3 Samples)",
+    "mrp": 250.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 192,
+    "name": "Glucose Tolerance Test (5 Samples)",
+    "mrp": 610.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 193,
+    "name": "Glucose, (RBS)",
+    "mrp": 50.0,
+    "special": 40.0,
+    "active": true
+  },
+  {
+    "id": 194,
+    "name": "Glucose, Fasting (FBS)",
+    "mrp": 50.0,
+    "special": 40.0,
+    "active": true
+  },
+  {
+    "id": 195,
+    "name": "Glucose, Post Lunch (PLBS)",
+    "mrp": 50.0,
+    "special": 40.0,
+    "active": true
+  },
+  {
+    "id": 196,
+    "name": "Glucose, Urine",
+    "mrp": 60.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 197,
+    "name": "Glycosylated Hb (HbA1C)",
+    "mrp": 500.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 198,
+    "name": "Grams Stain, Ascitic Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 199,
+    "name": "Grams Stain, Bronchial Wash",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 200,
+    "name": "Grams Stain, CSF",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 201,
+    "name": "Grams Stain, Guided Aspirate",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 202,
+    "name": "Grams Stain, Pericardial Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 203,
+    "name": "Grams Stain, Peritoneal Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 204,
+    "name": "Grams Stain, Pleural Fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 205,
+    "name": "Grams Stain, Pus",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 206,
+    "name": "Grams Stain, Semen",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 207,
+    "name": "Grams Stain, Sputum",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 208,
+    "name": "Grams Stain, Stool",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 209,
+    "name": "Grams Stain, Synovial fluid",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 210,
+    "name": "Grams Stain, Throat Swab",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 211,
+    "name": "Grams Stain, Urethral Swab",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 212,
+    "name": "Grams Stain, Urine",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 213,
+    "name": "Grams Stain, Vaginal Swab",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 214,
+    "name": "Grams Stain, Wound Swab",
+    "mrp": 200.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 215,
+    "name": "Haemogram",
+    "mrp": 400.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 216,
+    "name": "Hanging Drop, Stool",
+    "mrp": 310.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 217,
+    "name": "Hb Electrophoresis",
+    "mrp": 1340.0,
+    "special": 400.0,
+    "active": true
+  },
+  {
+    "id": 218,
+    "name": "HBV-DNA Detection (Qualitative)",
+    "mrp": 4080.0,
+    "special": 1500.0,
+    "active": true
+  },
+  {
+    "id": 219,
+    "name": "HBV-DNA Quantification (Viral load)",
+    "mrp": 5610.0,
+    "special": 1700.0,
+    "active": true
+  },
+  {
+    "id": 220,
+    "name": "HCV RNA Detection (Qualitative)",
+    "mrp": 4080.0,
+    "special": 1700.0,
+    "active": true
+  },
+  {
+    "id": 221,
+    "name": "HCV RNA Quantification (Viral load)",
+    "mrp": 5610.0,
+    "special": 1700.0,
+    "active": true
+  },
+  {
+    "id": 222,
+    "name": "HDL Cholesterol, Direct",
+    "mrp": 150.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 223,
+    "name": "Heinz Bodies, Blood",
+    "mrp": 410.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 224,
+    "name": "Hemoglobin (HB%)",
+    "mrp": 100.0,
+    "special": 40.0,
+    "active": true
+  },
+  {
+    "id": 225,
+    "name": "Hemoglobin, Urine",
+    "mrp": 260.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 226,
+    "name": "Hemosiderin, Urine",
+    "mrp": 1530.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 227,
+    "name": "Hepatitis B surface Antigen (HBsAg)",
+    "mrp": 620.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 228,
+    "name": "Hepatitis B surface Antigen (HBsAg) Rapid",
+    "mrp": 180.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 229,
+    "name": "Hepatitis C Virus (HCV) Antibody",
+    "mrp": 600.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 230,
+    "name": "Hepatitis C Virus Antibody (Anti HCV) Rapid",
+    "mrp": 510.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 231,
+    "name": "Herpes Simplex Virus I - IgG",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 232,
+    "name": "Herpes Simplex Virus I - IgM",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 233,
+    "name": "Herpes Simplex Virus I & II - IgG",
+    "mrp": 1840.0,
+    "special": 400.0,
+    "active": true
+  },
+  {
+    "id": 234,
+    "name": "Herpes Simplex Virus I & II - IgM",
+    "mrp": 1840.0,
+    "special": 400.0,
+    "active": true
+  },
+  {
+    "id": 235,
+    "name": "Herpes Simplex Virus II - IgG",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 236,
+    "name": "Herpes Simplex Virus II - IgM",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 237,
+    "name": "High Sensitivity - CRP (HS-CRP)",
+    "mrp": 720.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 238,
+    "name": "HIV Antibody",
+    "mrp": 620.0,
+    "special": 180.0,
+    "active": true
+  },
+  {
+    "id": 239,
+    "name": "HIV I & II Antibody Rapid",
+    "mrp": 250.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 240,
+    "name": "HIV-1-RNA Quantification (Viral Load)",
+    "mrp": 5610.0,
+    "special": 1700.0,
+    "active": true
+  },
+  {
+    "id": 241,
+    "name": "HLA - B27",
+    "mrp": 2040.0,
+    "special": 1260.0,
+    "active": true
+  },
+  {
+    "id": 242,
+    "name": "Homocysteine",
+    "mrp": 1230.0,
+    "special": 480.0,
+    "active": true
+  },
+  {
+    "id": 243,
+    "name": "Immunoglobulin IgA",
+    "mrp": 920.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 244,
+    "name": "Immunoglobulin IgG",
+    "mrp": 920.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 245,
+    "name": "Immunoglobulin IgM",
+    "mrp": 920.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 246,
+    "name": "Immunoglobulin Profile, Serum",
+    "mrp": 2550.0,
+    "special": 900.0,
+    "active": true
+  },
+  {
+    "id": 247,
+    "name": "Insulin - Fasting serum",
+    "mrp": 600.0,
+    "special": 180.0,
+    "active": true
+  },
+  {
+    "id": 248,
+    "name": "Insulin - Post serum",
+    "mrp": 600.0,
+    "special": 180.0,
+    "active": true
+  },
+  {
+    "id": 249,
+    "name": "Intact Parathyroid Hormone (iPTH)",
+    "mrp": 2550.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 250,
+    "name": "Iron",
+    "mrp": 410.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 251,
+    "name": "Iron with TIBC",
+    "mrp": 720.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 252,
+    "name": "Ketone Bodies, Urine",
+    "mrp": 260.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 253,
+    "name": "KOH Examination, Bal Fluid",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 254,
+    "name": "KOH Examination, Bronchial Wash",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 255,
+    "name": "KOH Examination, Fluid",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 256,
+    "name": "KOH Examination, Hair",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 257,
+    "name": "KOH Examination, Nail",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 258,
+    "name": "KOH Examination, pus",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 259,
+    "name": "KOH Examination, Skin Scrappings",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 260,
+    "name": "KOH Examination, Sputum",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 261,
+    "name": "KOH Examination, Tissue",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 262,
+    "name": "KOH Examination, Urine",
+    "mrp": 260.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 263,
+    "name": "Lactate",
+    "mrp": 1530.0,
+    "special": 660.0,
+    "active": true
+  },
+  {
+    "id": 264,
+    "name": "Lactate Dehydrogenase (LDH), Fluid",
+    "mrp": 510.0,
+    "special": 220.0,
+    "active": true
+  },
+  {
+    "id": 265,
+    "name": "Lactate Dehydrogenase (LDH), Serum",
+    "mrp": 510.0,
+    "special": 220.0,
+    "active": true
+  },
+  {
+    "id": 266,
+    "name": "Lipase",
+    "mrp": 550.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 267,
+    "name": "Lipase,Urine",
+    "mrp": 820.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 268,
+    "name": "Lipid Profile",
+    "mrp": 450.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 269,
+    "name": "Liver Function Test (LFT)",
+    "mrp": 450.0,
+    "special": 180.0,
+    "active": true
+  },
+  {
+    "id": 270,
+    "name": "Luteinizing Hormone (LH)",
+    "mrp": 500.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 271,
+    "name": "Magnesium",
+    "mrp": 510.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 272,
+    "name": "Magnesium ,Dialysis Fluid",
+    "mrp": 1530.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 273,
+    "name": "Malaria Test Rapid (PF)",
+    "mrp": 260.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 274,
+    "name": "Malaria Test Rapid (PV)",
+    "mrp": 260.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 275,
+    "name": "Malarial Antigen, Vivax & Falciparum",
+    "mrp": 620.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 276,
+    "name": "MCH",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 277,
+    "name": "MCHC",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 278,
+    "name": "MCV",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 279,
+    "name": "Metanephrine, Urine 24H",
+    "mrp": 3570.0,
+    "special": 1200.0,
+    "active": true
+  },
+  {
+    "id": 280,
+    "name": "Microalbumin, Urine 24H",
+    "mrp": 510.0,
+    "special": 180.0,
+    "active": true
+  },
+  {
+    "id": 281,
+    "name": "Microalbumin, Urine Spot",
+    "mrp": 300.0,
+    "special": 170.0,
+    "active": true
+  },
+  {
+    "id": 282,
+    "name": "Microfilaria Detection ,Blood",
+    "mrp": 260.0,
+    "special": 130.0,
+    "active": true
+  },
+  {
+    "id": 283,
+    "name": "Mullerian Inhibiting Substance (AMH)",
+    "mrp": 3570.0,
+    "special": 800.0,
+    "active": true
+  },
+  {
+    "id": 284,
+    "name": "Mycobacterium TB DNA Detection",
+    "mrp": 2250.0,
+    "special": 800.0,
+    "active": true
+  },
+  {
+    "id": 285,
+    "name": "Nasal Smear for Eosinophil Count",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 286,
+    "name": "Nitrate, Urine Spot",
+    "mrp": 2550.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 287,
+    "name": "Occult Blood, Stool",
+    "mrp": 150.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 288,
+    "name": "Operation Sterility test, Anaerobic culture",
+    "mrp": 260.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 289,
+    "name": "Operation Theatre Sterility Test (1 Swab)",
+    "mrp": 260.0,
+    "special": 130.0,
+    "active": true
+  },
+  {
+    "id": 290,
+    "name": "Operation Theatre Sterility Test (10 Swabs)",
+    "mrp": 1840.0,
+    "special": 1300.0,
+    "active": true
+  },
+  {
+    "id": 291,
+    "name": "Operation Theatre Sterility Test (15 Swabs)",
+    "mrp": 2550.0,
+    "special": 1950.0,
+    "active": true
+  },
+  {
+    "id": 292,
+    "name": "Operation Theatre Sterility Test (5 Swabs)",
+    "mrp": 1530.0,
+    "special": 650.0,
+    "active": true
+  },
+  {
+    "id": 293,
+    "name": "Osmolality, Serum",
+    "mrp": 820.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 294,
+    "name": "Osmolality, Urine",
+    "mrp": 820.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 295,
+    "name": "Osmolality-Osmolarity, Serum",
+    "mrp": 820.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 296,
+    "name": "Osmolality-Osmolarity, Urine",
+    "mrp": 820.0,
+    "special": 400.0,
+    "active": true
+  },
+  {
+    "id": 297,
+    "name": "Osmotic Fragility Test",
+    "mrp": 920.0,
+    "special": 400.0,
+    "active": true
+  },
+  {
+    "id": 298,
+    "name": "Ova Cyst, Stool",
+    "mrp": 100.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 299,
+    "name": "Packed Cell Volume (PCV)",
+    "mrp": 210.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 300,
+    "name": "P-ANCA",
+    "mrp": 1640.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 301,
+    "name": "Peripheral Smear for Abnormal Cells",
+    "mrp": 410.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 302,
+    "name": "Peripheral Smear For Malarial Parasites",
+    "mrp": 260.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 303,
+    "name": "Peripheral Smear Study",
+    "mrp": 410.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 304,
+    "name": "PH, Urine",
+    "mrp": 210.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 305,
+    "name": "Phospholipid Antibody (APA) Profile",
+    "mrp": 3060.0,
+    "special": 900.0,
+    "active": true
+  },
+  {
+    "id": 306,
+    "name": "Phospholipid Antibody (IgA)",
+    "mrp": 1230.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 307,
+    "name": "Phospholipid Antibody (IgG)",
+    "mrp": 1230.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 308,
+    "name": "Phospholipid Antibody (IgM)",
+    "mrp": 1230.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 309,
+    "name": "Phosphorous, Serum",
+    "mrp": 100.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 310,
+    "name": "Phosphorous,Dialysis Fluid",
+    "mrp": 410.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 311,
+    "name": "Platelet Count",
+    "mrp": 150.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 312,
+    "name": "Potassium Urine Spot",
+    "mrp": 410.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 313,
+    "name": "Potassium, Serum",
+    "mrp": 150.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 314,
+    "name": "Potassium, Urine 24H",
+    "mrp": 510.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 315,
+    "name": "Pregnancy Test, Urine",
+    "mrp": 100.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 316,
+    "name": "Progesterone",
+    "mrp": 900.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 317,
+    "name": "Prolactin",
+    "mrp": 500.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 318,
+    "name": "Prostate Specific Antigen, Total (PSA)",
+    "mrp": 800.0,
+    "special": 160.0,
+    "active": true
+  },
+  {
+    "id": 319,
+    "name": "Protein Electrophoresis, Serum",
+    "mrp": 1640.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 320,
+    "name": "Protein Total with Albumin",
+    "mrp": 310.0,
+    "special": 70.0,
+    "active": true
+  },
+  {
+    "id": 321,
+    "name": "Protein/Creatinine ratio, Urine Spot",
+    "mrp": 400.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 322,
+    "name": "Proteins Total, Serum",
+    "mrp": 200.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 323,
+    "name": "Proteins, Urine 24H",
+    "mrp": 250.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 324,
+    "name": "Proteins, Urine Spot",
+    "mrp": 150.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 325,
+    "name": "Prothrombin Time (PT)",
+    "mrp": 300.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 326,
+    "name": "Prothrombin Time With INR",
+    "mrp": 300.0,
+    "special": 130.0,
+    "active": true
+  },
+  {
+    "id": 327,
+    "name": "RDW Blood",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 328,
+    "name": "Red Blood Cells Count (RBC)",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 329,
+    "name": "Reducing Substances, Stool",
+    "mrp": 100.0,
+    "special": 130.0,
+    "active": true
+  },
+  {
+    "id": 330,
+    "name": "Reducing Substances, Urine",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 331,
+    "name": "Reticulocyte Count",
+    "mrp": 310.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 332,
+    "name": "Rh Antibody (Anti-D)",
+    "mrp": 1020.0,
+    "special": 550.0,
+    "active": true
+  },
+  {
+    "id": 333,
+    "name": "Rheumatoid Factor (RA Factor)",
+    "mrp": 250.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 334,
+    "name": "Rheumatoid Factor IgG Antibody",
+    "mrp": 1640.0,
+    "special": 700.0,
+    "active": true
+  },
+  {
+    "id": 335,
+    "name": "Rota Virus, Stool",
+    "mrp": 1230.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 336,
+    "name": "Rubella IgM Antibody",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 337,
+    "name": "Rubella Antibodies ( IgG & IgM )",
+    "mrp": 1530.0,
+    "special": 400.0,
+    "active": true
+  },
+  {
+    "id": 338,
+    "name": "Rubella IgG Antibody",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 339,
+    "name": "Semen Analysis",
+    "mrp": 460.0,
+    "special": 250.0,
+    "active": true
+  },
+  {
+    "id": 340,
+    "name": "Sickle Cell Test",
+    "mrp": 410.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 341,
+    "name": "Sodium, Dialysis Fluid",
+    "mrp": 310.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 342,
+    "name": "Sodium, Serum",
+    "mrp": 150.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 343,
+    "name": "Sodium, Urine 24H",
+    "mrp": 510.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 344,
+    "name": "Sodium, Urine Spot",
+    "mrp": 410.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 345,
+    "name": "Specific Gravity, Urine",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 346,
+    "name": "Stool Routine Examination",
+    "mrp": 310.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 347,
+    "name": "TB Quantiferon",
+    "mrp": 3680.0,
+    "special": 1100.0,
+    "active": true
+  },
+  {
+    "id": 348,
+    "name": "Testosterone, Total",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 349,
+    "name": "Thyroglobulin Antibody (TG)",
+    "mrp": 1530.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 350,
+    "name": "Thyroid Antibodies (TG,TPO)",
+    "mrp": 2550.0,
+    "special": 600.0,
+    "active": true
+  },
+  {
+    "id": 351,
+    "name": "Thyroid Peroxidase Antibodies (TPO, Microsomal)",
+    "mrp": 1530.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 352,
+    "name": "Thyroid Profile (T3,T4,TSH)",
+    "mrp": 500.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 353,
+    "name": "Thyroid Stimulating Hormone (TSH)",
+    "mrp": 250.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 354,
+    "name": "Thyroxine, Free (F-T4)",
+    "mrp": 350.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 355,
+    "name": "Thyroxine, Total (T4)",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 356,
+    "name": "Torch Profile - 10",
+    "mrp": 3570.0,
+    "special": 1300.0,
+    "active": true
+  },
+  {
+    "id": 357,
+    "name": "Torch Profile - 5 IgG",
+    "mrp": 2550.0,
+    "special": 650.0,
+    "active": true
+  },
+  {
+    "id": 358,
+    "name": "Torch Profile -5 IgM",
+    "mrp": 2550.0,
+    "special": 650.0,
+    "active": true
+  },
+  {
+    "id": 359,
+    "name": "Total IGE",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 360,
+    "name": "Total Iron Binding Capacity (TIBC)",
+    "mrp": 510.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 361,
+    "name": "Total WBC Count (TC)",
+    "mrp": 100.0,
+    "special": 90.0,
+    "active": true
+  },
+  {
+    "id": 362,
+    "name": "Toxoplasma IgG Antibody",
+    "mrp": 920.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 363,
+    "name": "Toxoplasma IgM Antibody",
+    "mrp": 500.0,
+    "special": 200.0,
+    "active": true
+  },
+  {
+    "id": 364,
+    "name": "Transferrin",
+    "mrp": 1020.0,
+    "special": 350.0,
+    "active": true
+  },
+  {
+    "id": 365,
+    "name": "Transferrin Saturation",
+    "mrp": 720.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 366,
+    "name": "Treponema Pallidum Haemagglutination Assay (TPHA)",
+    "mrp": 820.0,
+    "special": 300.0,
+    "active": true
+  },
+  {
+    "id": 367,
+    "name": "Triglycerides",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 368,
+    "name": "Triidothyronine, Free (F-T3)",
+    "mrp": 350.0,
+    "special": 80.0,
+    "active": true
+  },
+  {
+    "id": 369,
+    "name": "Triidothyronine, Total (T3)",
+    "mrp": 150.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 370,
+    "name": "Triple Marker",
+    "mrp": 3060.0,
+    "special": 650.0,
+    "active": true
+  },
+  {
+    "id": 371,
+    "name": "Troponin-I",
+    "mrp": 1900.0,
+    "special": 500.0,
+    "active": true
+  },
+  {
+    "id": 372,
+    "name": "Tuberculin Skin Test (Mantoux)",
+    "mrp": 310.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 373,
+    "name": "Urea, Serum",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 374,
+    "name": "Urea, Urine 24H",
+    "mrp": 410.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 375,
+    "name": "Uric Acid, Serum",
+    "mrp": 100.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 376,
+    "name": "Uric Acid, Urine 24H",
+    "mrp": 150.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 377,
+    "name": "Uric Acid, Urine Spot",
+    "mrp": 150.0,
+    "special": 120.0,
+    "active": true
+  },
+  {
+    "id": 378,
+    "name": "Urobilinogen, Urine",
+    "mrp": 210.0,
+    "special": 50.0,
+    "active": true
+  },
+  {
+    "id": 379,
+    "name": "VDRL (RPR), CSF",
+    "mrp": 310.0,
+    "special": 150.0,
+    "active": true
+  },
+  {
+    "id": 380,
+    "name": "VDRL (RPR), Serum",
+    "mrp": 150.0,
+    "special": 140.0,
+    "active": true
+  },
+  {
+    "id": 381,
+    "name": "Vitamin B12 (Cyanocobalamine),Serum",
+    "mrp": 1020.0,
+    "special": 170.0,
+    "active": true
+  },
+  {
+    "id": 382,
+    "name": "Weil Feilx Test",
+    "mrp": 1530.0,
+    "special": 550.0,
+    "active": true
+  },
+  {
+    "id": 383,
+    "name": "Western Blot Test For HIV- 1",
+    "mrp": 3060.0,
+    "special": 1600.0,
+    "active": true
+  },
+  {
+    "id": 384,
+    "name": "Widal Test , Slide Method",
+    "mrp": 150.0,
+    "special": 100.0,
+    "active": true
+  },
+  {
+    "id": 385,
+    "name": "Widal Test, Tube Method",
+    "mrp": 510.0,
+    "special": 100.0,
+    "active": true
+  }
+]
